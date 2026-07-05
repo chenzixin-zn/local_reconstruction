@@ -1,0 +1,2 @@
+geometry_msgs/Vector3 normal_direction
+float32 angle

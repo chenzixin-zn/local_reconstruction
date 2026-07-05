@@ -1,0 +1,12 @@
+string tracking_frame
+string relative_frame
+float32 translation_distance
+float32 rotational_distance
+bool live
+
+local_reconstruction_msgs/TSDFVolumeParams tsdf_params
+local_reconstruction_msgs/RGBDImageParams rgbd_params
+local_reconstruction_msgs/BBox3D original_bbox
+---
+bool success
+string message

@@ -1,0 +1,3 @@
+float32 depth_scale
+float32 depth_trunc
+bool convert_rgb_to_intensity

@@ -1,0 +1,12 @@
+string mesh_filepath
+uint32 min_num_faces
+local_reconstruction_msgs/NormalFilterParams[] normal_filters
+---
+bool success
+string message
+string mesh_filepath
+string mesh_frame
+uint32 integrated_frame_count
+uint32 vertex_count
+uint32 face_count
+string diagnostic

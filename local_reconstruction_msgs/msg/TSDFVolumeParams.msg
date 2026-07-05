@@ -1,0 +1,2 @@
+float32 voxel_length
+float32 sdf_trunc
